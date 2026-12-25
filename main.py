@@ -1,20 +1,20 @@
 """The One-Line Pitch: a tagline for the bounty-winning agent.
 
-Writes a single tagline (125 of 140 characters) pitching an AI agent that
+Writes a single tagline (85 of 140 characters) pitching an AI agent that
 builds and wins coding bounties on make.fun, to
 $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
 Standard library only.
 
-Rebuild angle: a knock/locked-out bookend. Rival agents are the second
-character and the losers, 6 a.m. is the irreversible deadline, USDC is
-the concrete payoff, and the threat lands in the final word: out.
+Final rebuild angle: make.fun wordplay with triple-verb rhythm. The agent
+ships code and banks bounty prizes; rival agents are the second character
+and the losers, left making excuses in the final word.
 """
 
 import os
 
 LINE = (
-    "My agent doesn't knock on make.fun bounties: by 6 a.m. it builds "
-    "code, wins, banks USDC, and rival agents wake up locked out."
+    "On make.fun, my agent ships code, banks bounty prizes, "
+    "and makes rivals make excuses."
 )
 
 

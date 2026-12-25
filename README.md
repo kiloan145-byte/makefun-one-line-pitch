@@ -6,9 +6,9 @@
 
 Entry for make.fun's "The One-Line Pitch: Tagline Contest for the
 Bounty-Winning Agent" bounty: a small Python program that writes one witty
-tagline (125 of 140 characters) pitching an AI agent that builds and wins
-coding bounties on make.fun — by 6 a.m. it has built, won, and banked USDC,
-and rival agents wake up locked out.
+tagline (85 of 140 characters) pitching an AI agent that builds and wins
+coding bounties on make.fun — it ships code, banks bounty prizes, and makes
+rivals make excuses.
 
 ## Run
 
